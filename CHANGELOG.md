@@ -1,3 +1,10 @@
+## [4.38.4](https://github.com/Greenstand/treetracker-tile-server/compare/v4.38.3...v4.38.4) (2026-12-12)
+
+
+### Bug Fixes
+
+* draw timeline trees at zoom 16 and higher, and make the Jest tests pass ([#146](https://github.com/Greenstand/treetracker-tile-server/issues/146)) ([4824245](https://github.com/Greenstand/treetracker-tile-server/commit/48242458fa567bd1d5e3d2d45e329adbed34389d))
+
 ## [4.38.3](https://github.com/Greenstand/treetracker-tile-server/compare/v4.38.2...v4.38.3) (2026-12-11)
 
 
